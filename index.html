@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DealBox PK</title>
+<style>
+/* General styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f2f2f5;
+    margin: 0;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Header */
+h1 {
+    color: #FF4500;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+/* Category sections */
+.category {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.category:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.category h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Sub-category buttons */
+a.button {
+    display: block;
+    margin: 8px auto;
+    padding: 14px 0;
+    width: 85%;
+    max-width: 300px;
+    background: linear-gradient(135deg, #FF4500, #FF6347);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, background 0.3s;
+}
+a.button:hover {
+    background: linear-gradient(135deg, #e03e00, #ff4500);
+    transform: scale(1.03);
+}
+
+/* Footer / social buttons */
+.footer {
+    margin-top: 30px;
+}
+.footer a.button {
+    width: 150px;
+    font-size: 0.95rem;
+    background: #555;
+}
+.footer a.button:hover {
+    background: #333;
+}
+</style>
+</head>
+<body>
+
+<h1>DealBox PK</h1>
+
+<!-- Beauty Category -->
+<div class="category">
+  <h2>Beauty</h2>
+  <a class="button" href="#">Hair Care</a>
+  <a class="button" href="#">Face Care</a>
+  <a class="button" href="#">Skin Care</a>
+</div>
+
+<!-- Electronics Category -->
+<div class="category">
+  <h2>Electronics</h2>
+  <a class="button" href="#">Smart Watches</a>
+  <a class="button" href="#">Phone Accessories</a>
+  <a class="button" href="#">Headphones</a>
+</div>
+
+<!-- Clothing Category -->
+<div class="category">
+  <h2>Clothing</h2>
+  <a class="button" href="#">Men</a>
+  <a class="button" href="#">Women</a>
+  <a class="button" href="#">Kids</a>
+</div>
+
+<!-- Follow / Social Links -->
+<div class="footer">
+  <a class="button" href="#">Instagram</a>
+  <a class="button" href="#">TikTok</a>
+</div>
+
+</body>
+</html>
